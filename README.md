@@ -34,7 +34,7 @@
 
 ---
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=30&color=FFFFFF&center=true&vCenter=true&width=600&lines=Inventory+App;VTab;More+Poster(MWC);VrwPack(MWC)">
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=30&color=FFFFFF&center=true&vCenter=true&width=600&lines=Inventory+App;VTab;More+Poster(MWC);VrwPack(MWC);Poltar+Web">
 </p>
 
 ---
