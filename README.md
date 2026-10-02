@@ -97,12 +97,13 @@ A collection of mods such as unlimited fuel, flashlight anywhere, and debugging 
 ---
 
 ## 🚀 Currently Learning
-- Python 🐍
+- Full Stack PHP Web Base Application
 - C# with Unity 🎮
 - Game Development Concepts
 
 ---
 ## 🎯 Focus
 - 🎮 Game Development (Unity)
+- 🌐 Web Development
 - 🧠 Learning System Design (basic)
 - 🔧 Modding & Experimentation
