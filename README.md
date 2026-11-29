@@ -3,11 +3,11 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=30&color=FFFFFF&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B+I'm+VRW;Unity+Game+Developer;Building+Games+%F0%9F%8E%AE;Learning+C%23+%26+Python">
 </p>
 <p align="center">
-🎮 Unity Developer passionate about building games and exploring game modding.
+  Unity Developer, Web Developer, & DotNet Framework Developer
 </p>
 
 ---
-## ⚙️ Tech Stack
+## Tech Stack
 
 <p align="center">
   <img src="https://img.shields.io/badge/Engine-Unity-black?logo=unity&style=for-the-badge">
@@ -18,7 +18,7 @@
 </p>
 
 ---
-## 📊 GitHub Stats
+## GitHub Stats
 <p align="center">
   
   [![Stats](https://github-stats-extended.vercel.app/api?username=vrw93&show_icons=true&theme=tokyonight)](https://vrwtutor.kesug.com)
@@ -30,7 +30,7 @@
 
 ---
 
-## 🚀 Projects
+## Projects
 
 ---
 <p align="center">
@@ -39,51 +39,51 @@
 
 ---
 
-### 📦 Inventory App
+### ⚡ Predator Companion
 <p>
-A desktop application built to manage and organize item borrowing efficiently.
+A Application Thats Add Missing Feature From Predatorsense App.
 </p>
 
-- 🔧 Tech: Python / Qt
-- 🎯 Focus: UI & data management
-- 🔗 https://github.com/vrw93/Inventory-App
+- Tech: .NetFramework, C#
+- Focus: QOL
+- https://github.com/vrw93/PredatorCompanion
 
 ---
 
-### 🌐 VTab (Custom New Tab Extension) [Maintenance Mode]
+### Inventory App
 <p>
-A customizable Chrome new tab extension designed to improve productivity and personalization.
+A Application built for managing item efficiently
 </p>
 
-- 🔧 Tech: JavaScript, HTML, CSS
-- 🎯 Focus: UI customization & browser extension
-- 🔗 https://github.com/vrw93/Vtab
+- Tech: Python / Qt
+- Focus: UI & data management
+- https://github.com/vrw93/Inventory-App
 
 ---
 
-### 🔧 More Poster (My Winter Car Mod)
+### VTab (Custom New Tab Extension) [Maintenance Mode]
 <p>
-A mod that enhances in-game customization by allowing players to add custom posters anywhere, anytime.
+A Customizable Chrome New Tab Extension.
 </p>
 
-- 🔧 Tech: C#, Unity, MSC Loader (for My Winter Car)
-- 🎯 Focus: Content extension & modding
-- 🔗 https://github.com/vrw93/More-Poster
+- Tech: JavaScript, HTML, CSS
+- Focus: UI Customization & Browser Extension
+- https://github.com/vrw93/Vtab
 
 ---
 
-### 🧩 VrwPack (My Winter Car Mod Pack)
+### VrwPack (My Winter Car Mod Pack)
 <p>
-A collection of mods such as unlimited fuel, flashlight anywhere, and debugging tools.
+A Collection Mod From VrwDev such Flashlight Anywhere, Unlimited Fuel, & Debugging Tools
 </p>
 
-- 🔧 Tech: C#, Unity, MSC Loader (for My Winter Car)
-- 🎯 Focus: Game enhancement
-- 🔗 https://github.com/vrw93/VrwPack-My-Winter-Car-Mod
+- Tech: C#, Unity, MSC Loader (For My Winter Car)
+- Focus: Game Enhancement
+- https://github.com/vrw93/VrwPack-My-Winter-Car-Mod
 
 ---
 
-## 📺 Contact
+## Contact
 
 <p align="center">
   <a href="https://www.youtube.com/@vrwtutor">
@@ -96,14 +96,14 @@ A collection of mods such as unlimited fuel, flashlight anywhere, and debugging 
 
 ---
 
-## 🚀 Currently Learning
-- Full Stack PHP Web Base Application
-- C# with Unity 🎮
+## Currently Learning
+- DotNet Framework C#
+- C# with Unity
 - Game Development Concepts
 
 ---
-## 🎯 Focus
-- 🎮 Game Development (Unity)
-- 🌐 Web Development
-- 🧠 Learning System Design (basic)
-- 🔧 Modding & Experimentation
+## Focus
+- Game Development (Unity)
+- Web Development
+- Learning System Design (basic)
+- Modding & Experimentation
